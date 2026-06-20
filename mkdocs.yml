@@ -1,0 +1,50 @@
+site_name: "🐾 ILLIT Docs"
+site_description: Documentación de práctica sobre el grupo ILLIT, creada con MkDocs y Material for MkDocs.
+
+theme:
+  name: material
+  language: es
+  logo: img/logo.png
+  favicon: img/logo.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: pink
+      accent: pink
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: pink
+      accent: pink
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo claro
+  font:
+    text: Poppins
+    code: Fira Code
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.sections
+    - navigation.expand
+    - content.tabs.link
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 🏠 Inicio: index.md
+  - 🌸 Perfil: instalacion.md
+  - 🎀 Discografía: comandos.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
